@@ -1,5 +1,9 @@
 # Waterfall Lab
 
+**[▶ Open the live demo](https://adamspencerbarnett-afk.github.io/Waterfall-River-System/)** — runs in the browser, nothing to install.
+
+[![The Waterfall Lab: a river falling over a cliff into a pool and running on between boulders](media/waterfall-lab.png)](https://adamspencerbarnett-afk.github.io/Waterfall-River-System/)
+
 A real-time waterfall and river water system, with a browser test bench around it. An upper river runs to a cliff, falls past rocks, a ledge and a shelf into a plunge pool, and leaves as a lower river between boulders.
 
 The water system is two files in [water/](water/) that can be copied into another program. The rest of the repository is the demo that exercises it.
@@ -19,7 +23,7 @@ Co-developed by **Adam Barnett** and **Claude** (Anthropic). MIT licensed.
 
 The lab is a static site: plain files, no build step and nothing to install. It needs a browser with WebGL 2.
 
-**On GitHub Pages.** In the repository on GitHub: Settings → Pages → "Deploy from a branch" → branch `main`, folder `/ (root)` → Save. After a minute the lab is live at `https://<user>.github.io/<repository>/`.
+**Live demo.** https://adamspencerbarnett-afk.github.io/Waterfall-River-System/ is this repository served by GitHub Pages. To host your own copy, fork it and set Settings → Pages → "Deploy from a branch" → branch `main`, folder `/ (root)` → Save; after a minute it is live at `https://<user>.github.io/<repository>/`.
 
 **On your own machine.** The page must be served over http (opening `index.html` from disk will not work). With [Node.js](https://nodejs.org) 18 or newer:
 

@@ -166,3 +166,9 @@
 - Decisions: commit author set for this repository only, using the GitHub no-reply address so no personal email is published; tracked files searched for personal paths and email addresses before the commit (none found).
 - Blocker: GitHub Pages is not switched on yet (the site address returns 404); it needs the owner to set Settings → Pages → Deploy from a branch → `main`, `/ (root)`.
 - Next: owner enables Pages; then check the live page.
+
+## 2026-12-02 — README picture and live demo link
+- Task (owner): add the owner's screenshot near the top of README and a link so visitors can load the demo from the GitHub Pages address; publish.
+- Files: new `media/waterfall-lab.png`; changed README.md (demo link and picture at the top, "Live demo" paragraph), MASTER.md (file map, published addresses).
+- Verified: GitHub Pages is on; `tools/shot.mjs` against https://adamspencerbarnett-afk.github.io/Waterfall-River-System/ loaded the lab with 58 built-in rocks, ran 30 s of water (balance error -2e-4 m3) with no console errors.
+- Next: none open for this task.

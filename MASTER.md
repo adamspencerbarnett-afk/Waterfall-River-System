@@ -25,7 +25,7 @@ Checks: `npm run simtest [-- seconds]` (water system in Node, no browser: volume
 - `lab/terrain.js` — pure data, runs in Node: `Terrain` (generates the grid: cliff, pool, ledge, shelf; source cells), `rockLayout`, seeded noise.
 - `water/WaterView.js` — three.js drawing of a `WaterSim`: `WaterView` (surface, edge curtain, droplets, mist) and `WetMap` (wet look for any MeshStandardMaterial). Also exports `gridGeometry`, `perimeterCells`.
 - `water/WaterSim.js` — the simulation, no dependencies: `Grid`, `WaterSim`, `WATER_DEFAULTS`; inside it `ShallowWater`, `Droplets`, `Mist`, `Wind`.
-- `tools/simtest.mjs`, `tools/shot.mjs` — the two checks. `index.html` (page shell + import map to `vendor/three/`), `serve.mjs` (static server, no dependencies), `start.bat` (Windows launcher), `.nojekyll` (GitHub Pages serves the files as they are).
+- `tools/simtest.mjs`, `tools/shot.mjs` — the two checks. `index.html` (page shell + import map to `vendor/three/`), `serve.mjs` (static server, no dependencies), `start.bat` (Windows launcher), `.nojekyll` (GitHub Pages serves the files as they are), `media/waterfall-lab.png` (the picture at the top of README).
 - `vendor/three/` — the three.js 0.187.0 files in use, copied unchanged with their licence. The FBX loader is fetched only when the optional rock scans exist.
 
 The `water/` folder is the part meant to be copied elsewhere; nothing in it refers to `lab/`. README shows how to use it.
@@ -57,8 +57,8 @@ Hybrid, the standard real-time approach (Chentanez & Müller 2010 style):
 Metres, y up. In the lab the river flows along +Z, X is across. Grid cell (i, k), index `k*nx+i`, default 96×256 @ 0.25 m. `grid.ground` = bare ground, `grid.height` = ground + rocks (what the water collides with), `grid.soil` = 0 rock … 1 soil. Water leaves the grid over the +z edge; the other edges are walls.
 
 ## Repository
-- Prepared for GitHub: `git init` on `main`, nothing committed or pushed yet. `README.md` is the public front page (use, settings, credits); this file is the design record; `LOG.md` the dated work log.
-- Tracked: `index.html`, `serve.mjs`, `start.bat`, `package.json`, `package-lock.json`, `LICENSE`, `water/`, `lab/`, `tools/`, `vendor/`, the three docs, `.gitignore`, `.gitattributes`, `.nojekyll`.
+- Published: https://github.com/adamspencerbarnett-afk/Waterfall-River-System, branch `main`; live demo on GitHub Pages at https://adamspencerbarnett-afk.github.io/Waterfall-River-System/. `README.md` is the public front page (use, settings, credits); this file is the design record; `LOG.md` the dated work log.
+- Tracked: `index.html`, `serve.mjs`, `start.bat`, `package.json`, `package-lock.json`, `LICENSE`, `water/`, `lab/`, `tools/`, `vendor/`, `media/`, the three docs, `.gitignore`, `.gitattributes`, `.nojekyll`.
 - Not tracked (`.gitignore`): `node_modules/`; `shots/` (tool output); `assets/rocks/` (licensed Megascans scans from the owner's local model library: do not publish unless the licence and the repository's visibility allow it; the lab falls back to built-in rocks without them); `archive/`.
 - `archive/` (local only): `v1/` = the code before the consolidation (the 21 source files, old tools, old docs, the unused cliff model) with a note on what was removed; `shots/`, `session-tests/`, `review-screenshots/` = past test images and scripts.
 - Credit rule: copied or ported code and the methods used are credited in the file header where they are used and in README "Credits".
