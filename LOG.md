@@ -159,3 +159,10 @@
 - Verified as a static site: only the 31 files git would upload, copied into a sub-folder and served without node_modules (as GitHub Pages serves `/<repository>/`): same script passes, lab runs with built-in rocks, simtest PASS.
 - Not verified: the real GitHub Pages deployment (nothing is committed or pushed); touch input; Firefox and Safari; `start.bat` from a cold start.
 - Next: owner reviews the interface in the live lab, then first commit, push and Pages setting.
+
+## 2026-12-02 — First publish to GitHub
+- Task (owner): publish to https://github.com/adamspencerbarnett-afk/Waterfall-River-System.
+- Files: none changed; first commit of the 31 tracked files on `main`, pushed to `origin`.
+- Decisions: commit author set for this repository only, using the GitHub no-reply address so no personal email is published; tracked files searched for personal paths and email addresses before the commit (none found).
+- Blocker: GitHub Pages is not switched on yet (the site address returns 404); it needs the owner to set Settings → Pages → Deploy from a branch → `main`, `/ (root)`.
+- Next: owner enables Pages; then check the live page.
