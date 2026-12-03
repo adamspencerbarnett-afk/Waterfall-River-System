@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Waterfall Lab</title>
+<meta name="description" content="A real-time waterfall and river water system running in the browser: shallow-water rivers, falling droplets, spray, mist and wind.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./lab/ui.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/build/three.module.js", "three/addons/": "./vendor/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="view"></div>
+<header id="bar" class="glass"></header>
+<div id="panels"></div>
+<aside id="stats" class="glass" aria-label="Readout"></aside>
+<div id="hint" class="glass">Starting…</div>
+<div id="fail">This page must be served over http.<br>Run <b>start.bat</b> (or <code>npm start</code>) in this folder and open http://localhost:5173</div>
+<script>
+  if (location.protocol === 'file:') document.getElementById('fail').style.display = 'flex';
+</script>
+<script type="module" src="./lab/app.js"></script>
+</body>
+</html>

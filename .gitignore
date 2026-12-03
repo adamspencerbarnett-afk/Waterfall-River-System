@@ -1,0 +1,21 @@
+# dependencies (restored by `npm install`)
+node_modules/
+
+# local test record: past screenshots, probe scripts, review images. Never goes to the repository.
+archive/
+
+# output of tools/shot.mjs
+shots/
+
+# Rock models and textures are licensed third-party scans (Quixel Megascans) and are not
+# redistributed here. Without them the lab falls back to its built-in procedural rocks.
+# If your licence and the repository's visibility allow it, delete the next line to track them.
+assets/rocks/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log

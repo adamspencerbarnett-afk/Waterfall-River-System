@@ -1,0 +1,20 @@
+{
+  "name": "waterfall-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Real-time waterfall and river water system (shallow-water heightfield + droplets + wind) with a browser test bench. Static site: no build step.",
+  "license": "MIT",
+  "author": "Adam Barnett",
+  "contributors": [
+    "Claude (Anthropic)"
+  ],
+  "type": "module",
+  "scripts": {
+    "start": "node serve.mjs",
+    "simtest": "node tools/simtest.mjs",
+    "shot": "node tools/shot.mjs"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^26.0.0"
+  }
+}
